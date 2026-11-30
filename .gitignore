@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+output/*.json
+output/*_crop*.png
+data/input/*_crop.png
+data/input/tax_variants/
